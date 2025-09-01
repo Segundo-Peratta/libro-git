@@ -1,0 +1,1 @@
+git es un sistema de ccontrol de versiones idea por linus torvalds
